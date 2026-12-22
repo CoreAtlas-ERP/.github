@@ -16,7 +16,7 @@ CoreAtlas, şirketlerin kullandığı ERP'nin üstünde salt okunur çalışan b
 ## Nasıl çalışır
 
 ```mermaid
-flowchart LR
+flowchart TB
     ERP[(ERP veritabanı)] -->|salt okunur| HAM[Ham katman]
     HAM --> ORTAK[Ortak veri modeli]
     ORTAK --> AJAN[Uzman ajanlar<br/>satış, stok, nakit, vergi]
